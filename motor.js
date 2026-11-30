@@ -79,9 +79,10 @@ function kilepGomb(){
   Mentes.kilep();korszak=null;belepes()},"sec");return g;
 }
 function modulSor(m){
+ if(!m.kerdesek.some(lathato))return el("div",{className:"modul-zart"},el("strong",{},E(),m.cim),el("small",{},"Csak emelt szintű kérdések. Ha kíváncsi vagy rá, a lap alján, a Beállításokban kapcsold be."));
  const l=kor(m,"alap"),s=allas(l);
  const extra=sz=>{const x=kor(m,sz),d=x.filter(q=>A().k[q.id]).length;return gomb([SZINT[sz],el("small",{},` ${d}/${x.length}`)],()=>indit(m,sz),"sec")};
- return el("div",{className:"modul"},el("div",{className:"modulfej"},el("strong",{},m.cim),el("small",{},s.kesz===s.ossz?`✓ ${s.jo}/${s.ossz} helyes`:`${s.kesz}/${s.ossz}`)),
+ return el("div",{className:"modul"},el("div",{className:"modulfej"},el("strong",{},m.cim),el("small",{},!s.ossz?"nem számít bele":s.kesz===s.ossz?`✓ ${s.jo}/${s.ossz} helyes`:`${s.kesz}/${s.ossz}`)),
   el("div",{className:"bar",role:"img","aria-label":`${s.kesz} / ${s.ossz} kész`},el("i",{style:`width:${100*s.kesz/(s.ossz||1)}%`})),
   el("div",{className:"gombok"},gomb(s.kesz===0?"Alapkör":s.kesz<s.ossz?"Folytatás":"Alapkör újra",()=>indit(m,"alap"),"fo"),extra("plusz"),extra("nehez")));
 }

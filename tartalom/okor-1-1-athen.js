@@ -51,10 +51,10 @@ MODULOK.push({
    "forrasSzoveg": "„Ha valaki szándék nélkül ölt, menjen száműzetésbe.”",
    "k": "Melyik következtetés helyes a részlet és ismereteid alapján?",
    "v": [
-    "A törvény figyelembe vette a szándék hiányát; az írott törvények pedig csökkentették az önkényt.",
-    "A törvény szerint minden emberölést halállal kellett büntetni.",
-    "A részlet bizonyítja, hogy a démosz ekkor már egyenjogú volt az előkelőkkel.",
-    "A törvény a büntetés megválasztását a sértett család tetszésére bízta."
+    "A törvény mérlegelte a szándék hiányát, és az írásba foglalás szűkítette az önkényt.",
+    "A törvény a szándékot nem vizsgálta, ezért minden emberölést halállal kellett büntetni.",
+    "A részlet azt bizonyítja, hogy a démosz ekkorra már teljesen egyenjogúvá vált az előkelőkkel.",
+    "A törvény a büntetés megválasztását minden esetben a sértett család tetszésére bízta."
    ],
    "tamp": "Mit emel ki a „szándék nélkül” kifejezés? Utána gondolj arra, miben más az írott törvény, mint a szokásjog.",
    "magy": "A részlet a szándék nélküli emberölésről rendelkezik, büntetése száműzetés. Az írásba foglalt törvények nyomán kevesebb lett az önkény és a vérbosszú, nőtt a jogbiztonság. Politikai egyenlőség ettől még nem jött létre. Egyetlen részletből a törvények egészét nem lehet megítélni.",
@@ -139,10 +139,10 @@ MODULOK.push({
    "forrasSzoveg": "„nem tartoztak ők számadással a szövetségeseknek, akik helyett harcolnak”",
    "k": "Melyik magyarázat kapcsolja össze helyesen a forrást a történelmi helyzettel?",
    "v": [
-    "A perzsák ellen létrehozott Déloszi Szövetségben Athén uralkodó helyzetbe került, és a tagok pénzét saját céljaira is felhasználta.",
-    "A Spárta vezette szövetség tagjai Athénnak fizettek, hogy megvédje őket a rómaiaktól.",
-    "A Déloszi Szövetség tagjai egyenlő arányban döntöttek a pénzről az athéni népgyűlésen.",
-    "Athén adót fizetett a szövetségeseinek, mert azok adták a teljes flottát."
+    "A perzsaellenes Déloszi Szövetségben Athén uralkodóvá vált, és a pénzt saját céljaira is költötte.",
+    "A Spárta vezette szövetség tagjai azért fizettek Athénnak, hogy az megvédje őket a rómaiaktól.",
+    "A Déloszi Szövetség tagjai az athéni népgyűlésen, egyenlő arányban döntöttek a közös pénzről.",
+    "Athén rendszeres adót fizetett a szövetségeseinek, mert a teljes hajóhadat azok állították ki."
    ],
    "tamp": "Ki ellen jött létre a szövetség, és hová került a pénztára?",
    "magy": "Periklész idején a szövetség pénztárát Déloszról Athénba vitték. A szövetségesek túladóztatása Athén virágkorának egyik forrása lett, és több tag fellázadt.",
@@ -266,10 +266,10 @@ MODULOK.push({
    ],
    "k": "Melyik következtetés helyes az adatsor és Szolón reformjáról szerzett ismereteid alapján?",
    "v": [
-    "A polgárok 72%-a a legalsó csoportba tartozott: részt vehettek a népgyűlésen, de a jogaik nem voltak azonosak a vagyonosakéival.",
-    "A polgárok többsége az 500 mérősök közé tartozott, ezért Szolón rendszere a többségnek adta a főbb hivatalokat.",
-    "A legalsó csoportba a polgárok 18%-a tartozott, őket Szolón a népgyűlésről is kizárta.",
-    "Mivel Szolón földet osztott, a táblázat négy csoportja azonos jogokat kapott."
+    "A polgárok 72%-a a legalsó csoportba tartozott: eljárhattak a népgyűlésre, de kevesebb joguk volt.",
+    "A többség az 500 mérősök közé tartozott, így Szolón rendszere nekik adta a főbb hivatalokat.",
+    "A legalsó csoportba a polgárok mindössze 18%-a tartozott, és őket Szolón a népgyűlésről is kizárta.",
+    "Mivel Szolón mindenkinek földet osztott, a táblázat mind a négy csoportja azonos jogokat kapott."
    ],
    "tamp": "Számold ki: 18 000 a 25 000-ből. Utána gondold végig, mihez kötötte Szolón a jogokat.",
    "magy": "18 000 / 25 000 = 72%. Szolón a jogokat és kötelességeket a jövedelemhez kötötte. A szegényebbek megjelenhettek a népgyűlésen, bizonyos hivatalok viszont csak a vagyonosabbak előtt nyíltak meg.",
@@ -472,10 +472,10 @@ MODULOK.push({
    "tudas": "Az ötszázak tanácsának (bulé) feladata és sorsolása",
    "k": "Az ábra és ismereteid alapján melyik állítás igaz az ötszázak tanácsára?",
    "v": [
-    "Tagjait a tíz phüléből sorsolták; előkészítette a népgyűlés munkáját és intézte a napi ügyeket.",
-    "Tagjai a volt arkhónok voltak, és egész életükre kerültek be.",
-    "A tíz sztratégosz nevezte ki a leggazdagabb polgárok közül.",
-    "Ez volt a legfőbb bírói testület, hatezer taggal."
+    "A tíz phüléből sorsolták; előkészítette a népgyűlést, és intézte a napi ügyeket.",
+    "Tagjai kizárólag a volt arkhónok voltak, akik egész életükre kerültek be a testületbe.",
+    "Tagjait a tíz sztratégosz nevezte ki minden évben a leggazdagabb polgárok közül.",
+    "Ez volt a legfőbb bírói testület, amely hatezer sorsolt polgárból állt."
    ],
    "tamp": "500 = 10 × 50.",
    "magy": "A tanács (bulé) meghatározta a népgyűlés napirendjét és intézte a napi ügyeket. Egy-egy phülé 50 tagú küldöttsége az év tizedében irányított.",
@@ -590,9 +590,9 @@ MODULOK.push({
    "k": "Miért volt fontos a napidíj a demokrácia működésében?",
    "v": [
     "A szegényebb polgárok is megengedhették maguknak a részvételt a közügyekben.",
-    "Így a metoikoszok is polgárjogot vásárolhattak.",
-    "Ebből fizették a Déloszi Szövetség tagjainak adóját.",
-    "Az arisztokraták kizárólagos jogát biztosította a bíráskodásra."
+    "Így a bevándorolt metoikoszok is megvásárolhatták a polgárjogot.",
+    "Ebből fizették ki a Déloszi Szövetség tagjaira kivetett éves adót.",
+    "Ez biztosította, hogy továbbra is csak az arisztokraták bíráskodhassanak."
    ],
    "tamp": "Mit veszít egy szegény ember, ha munka helyett egész nap ítélkezik?",
    "magy": "A napidíj pótolta a kieső jövedelem egy részét. Így a jog a gyakorlatban is használhatóvá vált; például az esküdtként részt vevő szegény polgárok pénzt kaptak.",
