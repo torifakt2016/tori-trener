@@ -1,0 +1,85 @@
+(()=>{
+const OSSZ=s=>"Összefoglalás, nem szó szerinti idézet – "+s;
+const EREDETI=s=>"Eredeti részlet – "+s;
+const q=(id,szint,fajta,tipus,tudas,k,x)=>({id,szint,fajta,tipus,tudas,k,...x,...(x.forrasSzoveg&&fajta.startsWith("Forrás")?{forrasKell:true}:{})});
+
+MODULOK.push({id:"felf-b",tema:"3.1-felf",cim:"A korai kapitalizmus: manufaktúra, bank, tőzsde, jobbágyság",forras:"12. évf. tankönyv (érettségi felkészítő), 165–166. o.; érettségi források (2025. okt., 2026. okt.)",kerdesek:[
+q("fb01","alap","Lexika","par","a kapitalizmus fogalmai","Párosítsd a fogalmat a jelentésével!",{
+parok:[["tőke","a profitot termelő befektetés"],["bérmunkás","bérért dolgozik, a termelőeszközök nem az övéi"],["részvénytársaság","a tulajdonosok a befizetett tőkéjük arányában részesednek"],["tőzsde","a részvények adásvételének piaca"]],
+tamp:"A tőkés gazdaság lényege a befektetett pénz hasznot hoz.",
+magy:"A tőke profitot termelő befektetés. A részvénytársaságban a részvényesek tőkéjük arányában tulajdonosok, a részvényeket a tőzsdén lehetett eladni.",
+fun:"A tőzsdén olyan árukkal is kereskedtek, amelyek nem is voltak a helyszínen, sőt még nem is léteztek."}),
+q("fb02","alap","Lexika","egy","a manufaktúra","Mi jellemezte a manufaktúrát?",{
+v:["A tőkés műhelyében bérmunkások dolgoztak, a munkafolyamatot részekre bontották","A céhmester saját műhelyében, a legényekkel készített egyedi termékeket","A parasztcsaládok otthon dolgoztak, a kereskedő pedig kiadta nekik a nyersanyagot","A gépekkel felszerelt gyárban gőzgép hajtotta a termelést"],
+tamp:"A manufaktúrában a tőkés tulajdonos és a bérmunkás elvált egymástól.",
+magy:"A manufaktúra a kapitalizmus első tipikus üzemformája: a befektető műhelyt épített, szerszámokat vett és bérmunkásokat fogadott fel. A munkafolyamatot részekre bontották.",
+fun:"A képzett munkaerő ritka és drága volt, ezért a munkásokat csak egy-egy részfeladatra tanították be."}),
+q("fb03","alap","Forrás + ismeret","egy","a tőzsde","Egy itáliai kereskedő Antwerpenről ezt írta 1567-ben. Mire utal a részlet?",{forrasSzoveg:"kereskedők reggel és este megállapított órákban",forrasJel:EREDETI("egy itáliai kereskedő leírása Antwerpenről, 1567"),
+v:["Rendszeres, szervezett kereskedésre egy tőzsdén","Céhek gyűlésére a városházán, a mesterek összejövetelére","A pénzváltók és a bankárok egyházi zsinatára","Egy téli vásárra, ahol egyszer évente adtak-vettek"],
+tamp:"A kereskedők a megállapított órákban jöttek össze, közvetítők révén kötöttek üzletet, váltókkal is kereskedtek.",
+magy:"A leírás az antwerpeni tőzsdéről szól: meghatározott időpontban találkoztak a kereskedők, és közvetítők segítségével árut és értékpapírokat adtak-vettek.",
+fun:"A leírás szerint az üzletkötők a legkülönbözőbb nyelveken tárgyaltak."}),
+q("fb04","alap","Forrás + ismeret","egy","a bank","Egy londoni szabályzat 1695-ből a pénzkölcsönzés és a pénz befogadása ügyében ezt írta elő. Milyen intézményről van szó?",{forrasSzoveg:"irányítsák és intézzék a Társaság minden ügyét",forrasJel:EREDETI("egy Londonban kiadott szabályzat, 1695"),
+v:["Bank","Céh","Manufaktúra","Tőzsde"],
+tamp:"A szabályzat a pénzkölcsönzésről és a pénz befogadásáról is rendelkezik.",
+magy:"A szabályzat a pénzkölcsönzés és a pénzbefogadás irányításáról szól, ez a bank tevékenysége.",
+fun:"A középkorban a pénzváltókból alakultak ki a hitelt is nyújtó bankok."}),
+q("fb05","alap","Forrás + ismeret","egy","a részvénytársaság","A holland kereskedők 1629-es kiváltságlevele a kalózok elleni védelmet említi. Mi indokolta a közös vállalkozás megalakítását?",{forrasSzoveg:"a kereskedők egyesített, közös ereje által",forrasJel:EREDETI("holland kereskedőknek adott kiváltságlevél, 1629"),
+v:["A tengeri kereskedelem nagy tőkét igényelt és kockázatos volt","A céhek megtiltották az egyéni vállalkozást a tengeri kereskedelemben","A tengeri kereskedelem kis tőkét igényelt, ezért bárki belevághatott","A király minden kereskedőt kötelezett a közös vállalkozásban való részvételre"],
+tamp:"Egyedül a kereskedők nem tudták volna védeni a hajóikat.",
+magy:"A távoli tengeri utak sok tőkét igényeltek és nagy kockázattal jártak. Ezért jelent meg a részvénytársaság, ahol a kereskedők közösen vállalkoztak.",
+fun:"A részvényeket bármikor el lehetett adni, ennek piaca volt a tőzsde."}),
+q("fb06","alap","Lexika","egy","a bankok szerepe","Miért támogatta a gazdasági növekedést a bankrendszer?",{
+v:["Több hitelezhető pénz lett, ezért a kamatok csökkentek, és hitelből is lehetett vállalkozni","A bankok minden vállalkozásnak ingyen adtak pénzt, kamat nélkül","A bankok megszüntették a pénzváltók működését, és a pénzt a kincstárba vitték","A bankokba tett betét kikerült a gazdaság körforgásából, így az infláció megszűnt"],
+tamp:"A betét kamatot hozott, a bank pedig kihelyezte a pénzt.",
+magy:"Az emberek kamatért bankba tették megtakarított pénzüket, nőtt a hitelezhető pénz, csökkentek a kamatok, és hitelfelvétellel is lehetett vállalkozást indítani.",
+fun:"A bankrendszer folyamatosan forgalomban tartotta a pénzt, nem került ki kincsként a gazdaság körforgásából."}),
+q("fb07","alap","Forrás + ismeret","egy","a bekerítések","Egy angol utazó 1617-ben a földbirtokosok jogsértéséről írt. Melyik jelenséget mutatja a részlet?",{forrasSzoveg:"szántóföldeket bekerített legelőkké alakítsák",forrasJel:EREDETI("Fynes Moryson angol utazó, 1617"),
+v:["A bekerítést: a szántók helyén juhlegelők lettek","A jobbágyok röghöz kötését a nagybirtokon","Az árforradalmat és a pénz értékvesztését","A céhek tilalmát a juhtenyésztés ellen"],
+tamp:"A juhok gyapja kellett a textilmanufaktúráknak.",
+magy:"Angliában a földbirtokosok a gyapjúkereslet miatt legelőkké alakították a szántóföldeket, az ott dolgozó parasztokat elűzték. Ezt nevezzük bekerítésnek.",
+fun:"A folyamat a 19. századig elhúzódott."}),
+q("fb08","alap","Lexika","csoport","kétféle fejlődés","Nyugat-Európára vagy Közép- és Kelet-Európára volt jellemző?",{csoportok:["Nyugat-Európa (Anglia)","Közép- és Kelet-Európa"],
+elemek:[["a parasztok elűzése, a bekerítések",0],["az elűzött parasztokból bérmunkások lesznek",0],["a szabad bérlők a jobbágyi függés megszűnése után",0],["a gabonaexport nő, a majorságok bővülnek",1],["a szabad költözés megszüntetése, röghöz kötés",1],["az örökös jobbágyság kialakulása",1]],
+tamp:"Nyugaton bérmunkás, keleten örökös jobbágy lett a paraszt.",
+magy:"Angliában a jobbágyi függés megszűnt, a bekerítések után a parasztokból bérmunkások lettek. Közép- és Kelet-Európában a gabonaexport miatt nőtt a robot, és kialakult az örökös jobbágyság.",
+fun:"Az árforradalom hatására fellendült a Kelet-Európából Nyugat-Európába irányuló gabonaexport."}),
+
+q("fb09","plusz","Forrás + ismeret","egy","az örökös jobbágyság","A Dózsa-felkelés leverése után hozott 1514-es törvény ezt a jogot vette el a parasztoktól. Mi következett ebből?",{forrasSzoveg:"szabadságukat, amely szerint egyik helyről a másikra költözhettek",forrasJel:EREDETI("magyar törvény a Dózsa György vezette parasztfelkelés leverése után, 1514"),
+v:["Kialakult az örökös jobbágyság, a jobbágyokat röghöz kötötték","A jobbágyok a városokba költözve manufaktúrák bérmunkásai lettek","A parasztok bérlőkké váltak, és a földesurak legelőt alakítottak a földből","A jobbágyok elvesztették minden tartozásukat a földesúr felé, és megszűnt a robot"],
+tamp:"A szabad költözés joga a jobbágyok kilépési lehetőségét jelentette.",
+magy:"A törvény megszüntette a szabad költözést: a jobbágy a földesúrhoz kötődött. A nyugat-európai bérmunkássá válás helyett Közép-Európában az örökös jobbágyság alakult ki.",
+fun:"A törvény a jobbágyokra egy aranyforint évi pénzbeli terhet és heti egy napi szolgálatot is kirótt."}),
+q("fb10","plusz","Ábra + ismeret","egy","az európai munkamegosztás","A táblázat az európai munkamegosztást mutatja. Melyik áru szállítása irányult Közép-Európából Nyugatra?",{tabla:[["Térség","Kivitel","Behozatal"],["Északnyugat-Európa (Németalföld, Anglia, Franciaország)","iparcikkek, fémeszközök, textil","gabona, hús, hal, fa"],["Közép- és Kelet-Európa","gabona, hús, hal, fa","fémeszközök, textil"]],
+v:["Gabona","Fűszer","Selyem","Porcelán"],
+tamp:"A kelet-európai térség nyersanyagot és élelmiszert szállított.",
+magy:"Közép- és Kelet-Európa a növekvő nyugati lakosságnak élelmet és nyersanyagot szállított, onnan iparcikkeket kapott. Ezt nevezik európai munkamegosztásnak.",
+fun:"A szállítás a Hanza hálózatán keresztül zajlott."}),
+q("fb11","plusz","Lexika","egy","a felvásárlás és kiadás rendszere","Mi volt a felvásárlás és kiadás rendszere?",{
+v:["A kereskedő nyersanyagot adott parasztcsaládoknak feldolgozásra, majd eladta a terméket", "A céhmester felvásárolta a legények munkáját, és eladta a nagyvárosi vásárokon", "Az állam felvásárolta a gabonát a jobbágyoktól, és kiadta a nagyobb városoknak", "A bankár részvényeket vásárolt, és osztalékot adott ki a többi részvényesnek"],
+tamp:"A termelést korlátozó céheket a kereskedők így kerülték meg.",
+magy:"Németalföldi kereskedők a felvásárolt terméket (például gyapjút) fizetségért kiadták parasztcsaládoknak feldolgozásra, majd a készterméket értékesítették.",
+fun:"Ez a rendszer a manufaktúra előtti lépcső volt."}),
+q("fb12","plusz","Forrás + ismeret","egy","az angol manufaktúrák termékei","Egy angol földrajztudós 1610-ben az üvegről írt. Mit mutat a leírás a manufaktúrák termékeiről?",{forrasSzoveg:"csak kevésbé tehetős emberek használják",forrasJel:EREDETI("William Camden angol földrajztudós útleírása, 1610"),
+v:["Olcsó, gyengébb minőségű tömegtermékeket készítettek, szegényebb vevőknek","Különleges, drága luxuscikkeket gyártottak az arisztokrácia számára","A céhmesterek által készített, kiváló minőségű, egyedi termékeket","A külföldi (spanyol) termékekkel azonos minőségű árut"],
+tamp:"A manufaktúra a munkafolyamat részekre bontásával gyors, de gyengébb minőségű árut adott.",
+magy:"A szerző szerint az üveg nem tiszta és átlátszó, ezért csak kevésbé tehetős emberek használják. A manufaktúrák jellemzően olcsó, gyengébb minőségű tömegterméket állítottak elő.",
+fun:"A szerző Sussex megyében vasbányákat, kohókat és üveghutákat is említett."}),
+q("fb13","nehez","Forrás + ismeret","egy","a termelés növelése","William Petty 1690-ben az angol királynak írta ezt. Mit mutat a szemléltetése a termelés növeléséről?",{forrasSzoveg:"egy nyomdász annyi példányt készít, mint százan kézzel írva",forrasJel:EREDETI("William Petty: Politikai számtan, 1690"),
+v:["Technikai fejlesztéssel és specializációval több áru állítható elő ugyanannyi emberrel","A termelés csak több munkás alkalmazásával növelhető, ezért a bérmunka a megoldás","A kézzel írt könyv értékesebb, ezért a nyomtatás károsítja a gazdaságot","A termelés növelésének egyetlen módja a gyarmati nemesfém megszerzése"],
+tamp:"A korábbi korokban több terméket csak több ember tudott előállítani.",
+magy:"Petty példái mutatják, hogy gépekkel, eszközökkel és specializációval ugyanannyi munkással többet lehet termelni. Ezért érdemes befektetni, és ebből alakult ki a tőke.",
+fun:"A szerző szerint különféle célokra különféle hajókat is építettek."}),
+q("fb14","nehez","Gondolkodtató","tobb","a bekerítések következményei","Melyik állítások igazak a bekerítésekre?",{
+jo:["A textilmanufaktúrák gyapjúigénye ösztönözte a legelők kialakítását","Az elűzött parasztokból a manufaktúrák bérmunkásai lettek","A földbirtokosokból tőkés vállalkozók lettek"],
+rossz:["A bekerítést az angol állam szigorúan tiltotta, és megakadályozta","Közép-Európában is a bekerítés vezetett a bérmunkás-réteg kialakulásához"],
+tamp:"Az állam nem akadályozta meg a bérleti szerződések felbontását, mert a nemesség is adózott.",
+magy:"Angliában a földbirtokosok legelőt csináltak a szántóból, az elűzött parasztok a manufaktúrákban találtak munkát. Közép-Európában az örökös jobbágyság alakult ki.",
+fun:"A folyamat a 19. századig elhúzódott."}),
+q("fb15","nehez","Gondolkodtató","sorrend","a termelési formák","Állítsd sorrendbe a termelés szervezésének formáit a kialakulásuk szerint!",{
+elemek:["Céhes kisipar","A felvásárlás és kiadás rendszere","Manufaktúra","Gyáripar (az ipari forradalom idején)"],
+tamp:"Az ipari forradalom később következett, mint a kora újkori manufaktúra.",
+magy:"A céhes ipart a kereskedők megkerülték a felvásárlás és kiadás rendszerével, majd megjelentek a manufaktúrák, végül a gyárak.",
+fun:"A gyáripar az ipari forradalom (18–19. század) terméke."})
+]});
+})();

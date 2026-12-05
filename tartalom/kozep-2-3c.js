@@ -85,9 +85,10 @@ q("sk07","alap","Térkép + ismeret","egy","A két kereszténység térben","A t
  ...kep("egyhaz-terkep","Térkép Európa vallásairól: külön árnyalat jelöli a nyugati és a keleti kereszténység területét, aláhúzással kiemelve két fontos várost, az egyik mellett az 1054-es évszámmal.","Vallások a 8. és a 11. századi Európában (9. évf. tankönyv, 92. o.)"),
  v:["Konstantinápoly","Esztergom","Córdoba","Canterbury"],
  tamp:"Keresd az 1054 évszámot!",magy:"A konstantinápolyi egyetemes pátriárka a keleti egyházak közül tekintélyével emelkedett ki.",fun:"A térképen a város régi neve, Bizánc is szerepel."}),
-q("sk08","alap","Lexika","egy","Az egyházak elnevezése","Melyik egyházat nevezzük görögkeletinek is?",{
- v:["az ortodoxot","a katolikust","az ariánust","a katharokét"],
- tamp:"A nyelv és a földrajzi irány is benne van a névben.",magy:"Az ortodox egyházat görögkeletinek is hívják.",fun:"Az ariánus irányzat korábbi: több germán törzs először ezt követte, mielőtt katolikus lett."}),
+q("sk08","alap","Forrás + ismeret","egy","A kereszténység megosztottsága","II. János Pál pápa 2001-ben egy ortodox egyházfőnél tett látogatásán a keresztesek 1204-es konstantinápolyi fosztogatására emlékezett. Mit mutat a részlet a két egyház viszonyáról?",{
+ forrasSzoveg:"Tragikus, hogy a fosztogatók azok voltak, akik azért indultak el",forrasJel:EREDETI("II. János Pál pápa beszéde az ortodox érseknél, 2001. május 4."),
+ v:["A katolikus egyház később is felelősséget érzett a keleti egyházzal szemben", "A pápa a szakadásért kizárólag a keleti egyházat tette felelőssé, és semmit sem sajnált", "A keresztesek valójában a keleti keresztények kérésére foglalták el a várost", "A szakadás után a két egyház között soha többé nem alakult ki semmilyen párbeszéd"],
+ tamp:"A pápa a latin keresztényekről mondja, hogy hittestvéreikkel fordultak szembe.",magy:"A keresztes hadjáratok során a keresztesek 1204-ben kifosztották Konstantinápolyt. A katolikus egyház a 2001-es beszédben sajnálkozását fejezte ki a keleti egyház felé.",fun:"A 2001-es látogatás óta a két egyház vezetői többször is találkoztak."}),
 q("sk09","plusz","Lexika","beir","A pátriárka","Hogyan nevezik az önálló keleti egyházak legfőbb vezetőjét?",{
  e:true,valasz:["pátriárka","patriarka","pátriárcha"],minta:"pátriárka",
  tamp:"Konstantinápolyban is ilyen címet viseltek.",magy:"A keleti keresztény országok önálló patriarkátussal rendelkeztek; élükön a pátriárka állt. A konstantinápolyi egyetemes pátriárka csak tekintélyben emelkedett ki közülük.",fun:"A szó görög eredetű, jelentése: ősatya, családfő."}),

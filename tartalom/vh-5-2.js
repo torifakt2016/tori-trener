@@ -1,0 +1,161 @@
+(()=>{
+const OSSZ=s=>"Összefoglalás, nem szó szerinti idézet – "+s;
+const EREDETI=s=>"Eredeti részlet – "+s;
+const q=(id,szint,fajta,tipus,tudas,k,x)=>({id,szint,fajta,tipus,tudas,k,...x,...(x.forrasSzoveg&&fajta.startsWith("Forrás")?{forrasKell:true}:{})});
+
+MODULOK.push({id:"karolyi",tema:"5.2-forradalom",cim:"Az őszirózsás forradalom és a Károlyi-kormány",forras:"11. évf. tankönyv, 66–71. o.",kerdesek:[
+q("kf01","alap","Lexika","par","a forradalom eseményei","Párosítsd az eseményeket a dátumokkal!",{
+parok:[["1918. október 31.","az őszirózsás forradalom győzelme, Károlyi miniszterelnök"],["1918. november 16.","a köztársaság kikiáltása"],["1919. március 20.","a Vix-jegyzék átadása"],["1919. március 21.","a Tanácsköztársaság kikiáltása"]],
+tamp:"A Vix-jegyzék átadása után egy nappal kiáltották ki a Tanácsköztársaságot.",
+magy:"A forradalom 1918. október 31-én győzött; novemberben köztársaság lett, majd a Vix-jegyzék és a hatalomátadás 1919 márciusában következett.",
+fun:"Károlyi Mihály 1919 januárjától köztársasági elnök volt."}),
+q("kf02","alap","Lexika","egy","az őszirózsás forradalom elnevezése","Miért nevezzük a forradalmat őszirózsásnak?",{
+v:["A katonák a sapkarózsa helyére őszirózsát tűztek, a közös hadsereg jelképe helyett","A Nemzeti Tanács zászlaján őszirózsa volt, ezt vitték a tüntetők a Lánchídra","A virágot a király ajándékozta a tüntetőknek a Lánchídon vívott harc után","A forradalom vezetői őszirózsákat osztottak szét a kormány minden tagjának"],
+tamp:"A katonák a jelképet cserélték le a sapkájukon.",
+magy:"A katonák letépték a közös hadsereg sapkarózsáját, és helyére őszirózsát meg nemzeti színű kokárdát tűztek.",
+fun:"Az őszirózsa a forradalom egyik legismertebb jelképe lett."}),
+q("kf03","alap","Forrás + ismeret","egy","Wilson ígérete","Mit ígért Wilson elnök a Monarchia népeinek ebben a részletben?",{forrasSzoveg:"az önálló fejlődés legszabadabb lehetőségét",forrasJel:EREDETI("Wilson elnök tizennégy pontjából, 1918. január 8."),
+v:["Az önálló fejlődés lehetőségét, de nem mondta ki kifejezetten az elszakadás jogát","Az azonnali függetlenséget és a Monarchia megszüntetését minden nép számára","A Monarchia határainak és kormányzásának változatlan, teljes megőrzését","Csak a magyaroknak ígért önrendelkezést, a nemzetiségeknek nem"],
+tamp:"Figyeld meg, mit nem mond ki a szöveg!",
+magy:"Wilson januárban még nem a Monarchia szétverését ígérte. A nemzetiségek ezt hamarosan függetlenségnek értelmezték, a magyarok viszont a fennmaradásra gondoltak.",
+fun:"Júniusban az amerikai elnök már másként vélekedett a Monarchia egységéről."}),
+q("kf04","alap","Forrás + ismeret","egy","IV. Károly nyilatkozata","Mit jelent IV. Károly nyilatkozata az államügyek vitelében való részvételről?",{forrasSzoveg:"személyem akadályul szolgáljon a magyar nemzet szabad fejlődésének",forrasJel:EREDETI("IV. Károly nyilatkozata, 1918. november 13."),
+v:["Felfüggesztette uralkodói jogai gyakorlását, de a trónról nem mondott le végleg","A trónról véglegesen lemondott, és kijelentette, hogy soha nem tér vissza","Megtiltotta a köztársaság kikiáltását, és fegyveres ellenállásra szólított fel","Átadta a hatalmat a Nemzeti Tanácsnak, és külföldre emigrált Svájcba"],
+tamp:"A szöveg nem használja a lemondás szót.",
+magy:"A király felfüggesztette az uralkodói jogai gyakorlását. Ezért állíthatták később a Habsburg-pártiak, hogy a trónról nem mondott le.",
+fun:"Ez a lépés a Monarchia két állama közti államjogi kapcsolatot is megszüntette."}),
+q("kf05","alap","Lexika","egy","Károlyi politikája","Melyik jellemzi legjobban Károlyi Mihály politikáját 1918 őszén?",{
+v:["Pacifista, antantbarát politika, amely az igazságos békében bízott","Háborúpárti politika, amely az utolsó emberig tartó harcra szólított fel","Szovjet mintájú diktatúra kiépítésére törekvő politika a munkásosztályra építve","A Monarchia visszaállítását és a király hatalmának megerősítését célzó politika"],
+tamp:"Károlyi a háború idején is a békét sürgette.",
+magy:"Károlyi pacifista volt, és bízott az antant jóindulatában. A kormány gyakorlatilag lemondott a fegyveres ellenállásról.",
+fun:"Károlyi emlékműve körül a 2010-es években heves viták folytak."}),
+q("kf06","alap","Gondolkodtató","egy","a fegyveres ellenállás elmaradása","Miért nem tudott a Károlyi-kormány komoly fegyveres ellenállást kifejteni az utódállamok előrenyomulásával szemben?",{
+v:["Nem volt hadra fogható hadsereg, az ország egyszerre több fronton fenyegetve állt, és a kormány a békében bízott","A kormány egyetlen utódállam hadseregét sem tartotta ellenségnek, ezért tárgyalásokat sem folytatott","A király megtiltotta a harcot, és a Nemzeti Tanács ezt végrehajtotta mindenütt","A magyar hadsereg létszáma meghaladta az utódállamokét, de nem volt fegyvere"],
+tamp:"Három tényezőt is találsz a szövegben: a hadsereg, a frontok, a remény.",
+magy:"A hazatérő katonák nagyrészt rendezetlenül oszlottak szét, három-négy fronton kellett volna védekezni a túlerővel szemben, és a kormány az antant értékelő békéjében bízott.",
+fun:"Linder Béla honvédelmi miniszter híres mondata is a katonai szervezetlenséget jelképezi."}),
+q("kf07","alap","Lexika","csoport","a Károlyi-kormány mérlege","Sorold be a Károlyi-kormány intézkedéseit és kudarcait!",{csoportok:["megvalósult","elmaradt vagy kudarc"],
+elemek:[["a köztársaság kikiáltása",0],["a választójog kiterjesztése a nőkre is",0],["az antant elismerése a magyar kormány iránt",1],["a földreform tényleges végrehajtása országosan",1],["a területek védelme az utódállami csapatokkal szemben",1]],
+tamp:"A földosztást Károlyi csak a saját birtokán kezdte meg.",
+magy:"A kormány kikiáltotta a köztársaságot, és kiterjesztette a választójogot; az antant elismerése, az országos földosztás és az ország védelme elmaradt.",
+fun:"A népköztársaság idején végül nem tartottak választásokat."}),
+q("kf08","alap","Gondolkodtató","sorrend","a forradalom lépései","Állítsd időrendbe!",{
+elemek:["A tüntetőket a Lánchídon feltartóztatja a karhatalom","Károlyit miniszterelnökké nevezik ki","IV. Károly felfüggeszti uralkodói jogainak gyakorlását","Kikiáltják a köztársaságot","Átadják a Vix-jegyzéket"],
+tamp:"Az első esemény még október végén történt.",
+magy:"Lánchídi csata (okt. 28.) – Károlyi kinevezése (okt. 31.) – IV. Károly nyilatkozata (nov. 13.) – köztársaság (nov. 16.) – Vix-jegyzék (1919. márc. 20.).",
+fun:"Tisza István meggyilkolása szintén október 31-én történt."}),
+q("kf09","plusz","Lexika","par","emelt szintű fogalmak","Párosítsd a fogalmakat a jelentésükkel!",{e:true,
+parok:[["Magyar Nemzeti Tanács","az ellenzék 1918-ban alakult szervezete, Károlyi vezetésével"],["demarkációs vonal","a fegyverszünetben kijelölt katonai választóvonal"],["pacifizmus","a háborút elutasító, békét hirdető irányzat"],["jegyrendszer","a hiánycikkek jegyekkel történő elosztása"]],
+tamp:"A „demarkáció” határkijelölést jelent.",
+magy:"A Nemzeti Tanács a háború végén jött létre; a belgrádi megállapodás demarkációs vonalat jelölt ki; a jegyrendszer a háborús hiány következménye volt.",
+fun:"A belgrádi vonal a Dráva–Maros mögött húzódott."}),
+q("kf10","plusz","Forrás + ismeret","egy","a Vix-jegyzék és a hatalomátadás","Mit állít Károlyi a visszaemlékezésében a hatalomátadásról?",{forrasSzoveg:"Ezt a proklamációt én sem nem fogalmaztam, sem alá nem írtam.",forrasJel:EREDETI("Károlyi Mihály visszaemlékezése a hatalomátadásról szóló kiáltványról"),
+v:["Hogy a hatalom átadásáról szóló kiáltvány nem tőle származott, hamisítvány volt","Hogy a kiáltványt ő fogalmazta, de más írta alá a kormány nevében","Hogy a Vix-jegyzéket ő fogalmazta meg a békekonferencia megbízásából","Hogy a hatalmat Bethlen Istvánnak adta át az ultimátum elfogadása után"],
+tamp:"Egy mondatot idéz: mit tagad?",
+magy:"Károlyi szerint a „proklamáció” hamisítvány volt. Vitatott, hogy átadta-e a hatalmat a kommunistáknak; a szociáldemokratákra szerette volna bízni.",
+fun:"A visszaemlékezés a Vix-jegyzék 24 órás határidejét is említi."}),
+q("kf11","plusz","Gondolkodtató","egy","a Vix-jegyzék jelentősége","Miért nem fogadhatta el egyetlen magyar politikai erő a Vix-jegyzéket?",{
+v:["Területek feladását jelentette volna a békekötés előtt, és megszűnt volna a kormány hitele","A jegyzék a király visszahelyezését követelte, amit a köztársaság elutasított","A jegyzék a szovjet Oroszországhoz való csatlakozást írta elő a magyar kormánynak","A jegyzék elfogadása a háborús jóvátétel összegét többszörösére növelte volna"],
+tamp:"A békekonferencia döntései ekkor még nem voltak végleg lezárva.",
+magy:"A jegyzék a Tiszáig való visszavonulást követelte, így előre rögzítette volna a határokat. Elfogadása politikai öngyilkosság lett volna.",
+fun:"A jegyzék átadására Vix alezredes érkezett Budapestre az antant képviseletében."}),
+q("kf12","plusz","Gondolkodtató","egy","a nemzetiségi politika kudarca","Miért nem hozott eredményt Jászi Oszkár autonómiaajánlata?",{
+v:["Már nem autonómiát, hanem önálló államot akartak, és hadsereget szerveztek","A nemzetiségek az ajánlatot elfogadták, de a magyar országgyűlés elutasította","A kormány az ajánlatot visszavonta, mert az antant ezt követelte tőle","A nemzetiségeknek sem papíron, sem ténylegesen nem volt semmilyen követelésük"],
+tamp:"1918 őszén sorra alakultak az új államok.",
+magy:"Az utódállamok már saját államot kívántak, az antant támogatásával (tisztek, hadianyag), és területeket foglaltak el.",
+fun:"Jászi Oszkár volt a nemzetiségügyi miniszter."}),
+q("kf13","nehez","Forrás + ismeret","egy","történészi vélemények Károlyiról","Melyik megállapítás összhangban áll a két történész véleményével?",{forrasSzoveg:["Károlyi jó szándékú, de a feladatok nagyságához nem tudott felnőni; nem hazaáruló és nem ő okozta Trianont.","A vesztes ügynek áruló kell: a jobboldalon az árulás mítoszát szolgálta a forradalom, a baloldalon az első köztársaság a demokratikus Magyarország ősképe maradt."],forrasJel:[OSSZ("Romsics Ignác (2019)"),OSSZ("Hatos Pál (2018)")],
+v:["Megítélése a politikai nézőponttól függ, de Trianon egyedüli okának egyikük sem tartja","Károlyi mindkettő szerint tudatos hazaáruló volt, aki szándékosan szétverte az országot","Mindkét történész szerint a köztársaság sikeresen megvalósította minden célját","Károlyi mindkettő szerint tökéletes politikus volt, akit senki sem bírálhat"],
+tamp:"Keresd meg, mit állít Romsics Trianon okozójáról!",
+magy:"Romsics szerint Károlyi kudarcos, de jószándékú politikus volt; Hatos szerint megítélése a politikai oldal szerint más és más.",
+fun:"A Károlyi-szobor Kossuth téri áthelyezése vitát váltott ki."}),
+q("kf14","nehez","Gondolkodtató","egy","Wilson álláspontjának változása","Mi magyarázhatja, hogy Wilson 1918 januárjában még autonómiát ígért, júniusban viszont már elfogadta a Monarchia felbomlását?",{
+v:["A háború alakulása és a nemzetiségi emigránsok lobbija a felbomlás felé tolta az antantot","A Monarchia közben békét kötött az USA-val, és ezzel igazolta a szétesés szükségességét","A magyar kormány nyíltan kikiáltotta a függetlenséget Wilson tiltakozása ellenére","Az amerikai elnök a személyes vélemény helyett a király kérésére döntött így"],
+tamp:"A szöveg szerint a nemzetiségi emigránsoknak jó kapcsolataik voltak az antant köreivel.",
+magy:"Az antanthatalmak célja a háború során fokozatosan a Monarchia felbontása lett; a nemzetiségi emigráns politikusok ezt támogatták.",
+fun:"Magyarországnak nem voltak ilyen kapcsolatokkal rendelkező politikusai."}),
+q("kf15","nehez","Gondolkodtató","egy","a földreform sorsa","Miért nem csökkentette a földreform az elégedetlenséget?",{
+v:["Megkésve hirdették ki, kárpótlással járt, és alig valósult meg Károlyi saját birtokán kívül","Az volt a baj, hogy a földet teljes egészében a nagybirtokosoknak adták vissza","A földreform minden birtokot állami tulajdonba vett, és megszüntette a magángazdaságot","A földeket kizárólag külföldieknek osztották ki, ezért a helyi parasztok kimaradtak"],
+tamp:"A földigénylők régóta vártak a földre.",
+magy:"A reformot 1919 februárjában hirdették ki, kárpótlás fejében 5–20 holdas birtokokat akartak adni, de Károlyin kívül kevesen osztottak földet.",
+fun:"Károlyi a kápolnai birtokán kezdte a földosztást."})
+]});
+
+MODULOK.push({id:"tanacs",tema:"5.2-forradalom",cim:"A Tanácsköztársaság és az ellenforradalom",forras:"11. évf. tankönyv, 72–77. o.",kerdesek:[
+q("tn01","alap","Lexika","par","a terror és ellenterror fogalmai","Párosítsd a fogalmakat a jelentésükkel!",{
+parok:[["vörösterror","a Tanácsköztársaság ellenfelei elleni erőszak"],["fehérterror","a Tanácsköztársaság híveinek üldözése, bírói ítélet nélküli megtorlások"],["Lenin-fiúk","a vörösterrort végrehajtó különítmények"],["Rongyos Gárda","az ellenforradalom irreguláris fegyveres csoportja"]],
+tamp:"Mindkét terrort politikai ellenfelek ellen alkalmazták.",
+magy:"A Tanácsköztársaság idején a vörösterror, utána a fehérterror okozott áldozatokat; a Rongyos Gárda a második időszak jellegzetes szervezete volt.",
+fun:"A fehérterrornak közel 1200 áldozata volt."}),
+q("tn02","alap","Forrás + ismeret","egy","a Tanácsköztársaság jellege","Milyen hatalomgyakorlásra utal a kiáltvány szerzőinek ez a mondata?",{forrasSzoveg:"Halállal sújt le az ellenforradalom banditáira",forrasJel:EREDETI("A Forradalmi Kormányzótanács kiáltványa, 1919. március 21."),
+v:["Proletárdiktatúrára, amely erőszakkal számol le a rendszer ellenfeleivel","Többpárti demokráciára, amely a jogszerű ítélkezést tartja szem előtt","A monarchia visszaállítására, amelyet a Habsburg-ház tagjai vezetnek","Az antant védnöksége alatt kiépülő demokratikus köztársaságra"],
+tamp:"Mit jelent a halállal való fenyegetés?",
+magy:"A rendszer proletárdiktatúrát hirdetett: egypártrendszer és erőszak az ellenfelekkel szemben.",
+fun:"A kiáltvány tervezett cselekvéseit a szovjet példa ihlette."}),
+q("tn03","alap","Lexika","egy","a földkérdés megoldása","Hogyan oldotta meg a földkérdést a Tanácsköztársaság?",{
+v:["Szocializálták a nagybirtokot, földet nem osztottak a parasztoknak","A nagybirtokokat teljesen felosztották, és mindenki saját földet kapott","A földreformot Károlyi 1919. februári rendelete szerint hajtották végre","A földek tulajdonosai nem változtak, és a nagybirtok sértetlen maradt"],
+tamp:"A parasztok nem azt kapták, amit vártak.",
+magy:"A kommunisták nem törpebirtokokat akartak teremteni, hanem szocialista termelőszövetkezeteket. Ez eltávolította a parasztokat a rendszertől.",
+fun:"A Tanácsköztársaság a bankokat, bányákat és nagyüzemeket is szocializálta."}),
+q("tn04","alap","Kép + ismeret","egy","a plakát szereplői","Mely két társadalmi csoport tagjai szerepelnek a plakáton?",{kep:"img/tanacs-plakat.jpg",kepAlt:"1919-es propagandaplakát: „Adjatok élelmet! Ha nincs erőnk dolgozni, nem kaphattok szerszámot, ruhát!” – parasztok kocsival, munkások szerszámmal",kepFelirat:"Propagandaplakát, 1919 – 2025. májusi középszintű feladatsor",
+v:["A parasztság és a munkásság","A földbirtokosok és a gyárosok","A polgárság és a papság","A katonák és a tisztviselők"],
+tamp:"Nézd meg, ki mit tart a kezében: kocsi, szerszám.",
+magy:"A plakáton a falusi (paraszt) és a városi (munkás) réteg látható. Az üzenet: a városnak élelmiszer kell, a falunak szerszám és ruha.",
+fun:"A plakátot Zádor István készítette 1919-ben; ez az érettségi feladat része volt."}),
+q("tn05","alap","Gondolkodtató","egy","az északi hadjárat","Mi volt az északi hadjárat célja a kommunista vezetők szemében?",{
+v:["A román és a csehszlovák hadsereg szétválasztása, kapcsolat a szovjetekkel","A Habsburg-dinasztia visszahelyezése a magyar trónra a Felvidéken","Lengyelország megtámadása és a nyugati határ lezárása a csapatokkal","Az antant csapatainak kiűzése a Dunántúlról a Nemzeti Hadsereggel közösen"],
+tamp:"A cél részben politikai, részben katonai volt.",
+magy:"A májusi hadjárat visszafoglalta Salgótarjánt, Miskolcot és Kassát, és a szovjet kapcsolatot szolgálta.",
+fun:"A Felvidéken a világforradalom jegyében Szlovák Tanácsköztársaságot is kiáltottak ki."}),
+q("tn06","alap","Lexika","egy","a Tanácsköztársaság bukása","Hogyan ért véget a Tanácsköztársaság?",{
+v:["A Vörös Hadsereg támadása összeomlott, a románok megindultak, augusztus 1-jén megszűnt","Az antant csapatai katonai puccsal döntötték meg a Forradalmi Kormányzótanácsot","A népszavazás eredményeképp a nép lemondatta a kommunista vezetőket","Kun Béla önként átadta a hatalmat Horthynak a Nemzeti Hadsereg előtt"],
+tamp:"A románok megindultak a főváros felé.",
+magy:"A Tiszántúlon indult támadás kudarca után a tömegbázisát vesztett kormány 133 nap után megbukott.",
+fun:"A románok augusztus elején bevonultak Budapestre."}),
+q("tn07","alap","Gondolkodtató","sorrend","1919–1920 eseményei","Állítsd időrendbe!",{
+elemek:["Kikiáltják a Tanácsköztársaságot","Megindul az északi hadjárat","A Tanácsköztársaság megbukik","Horthy bevonul Budapestre a Nemzeti Hadsereggel","A nemzetgyűlés Horthyt kormányzóvá választja"],
+tamp:"A kormányzóválasztás 1920 tavaszán történt.",
+magy:"1919. márc. 21. – 1919. május – 1919. aug. 1. – 1919. nov. 16. – 1920. márc.",
+fun:"A kormányzó jogköre a királyénál kisebb volt."}),
+q("tn08","alap","Lexika","egy","Horthy 1919-ben","Mi volt Horthy Miklós szerepe 1919 nyarán?",{
+v:["A szegedi ellenkormány hadügyminisztere és a Nemzeti Hadsereg főparancsnoka","A Forradalmi Kormányzótanács elnöke és a Vörös Hadsereg parancsnoka","A békedelegáció vezetője a párizsi tárgyalásokon","Az antant megbízottja, aki Károlyit kormányra segítette"],
+tamp:"A Nemzeti Hadsereget Szegeden szervezték.",
+magy:"A szegedi ellenkormányban Horthy lett a hadügyminiszter; a Nemzeti Hadsereg vezetőjeként vonult be Budapestre.",
+fun:"Horthy a világháború végén az osztrák–magyar flotta főparancsnoka volt."}),
+q("tn09","plusz","Lexika","par","emelt szintű fogalmak és személyek","Párosítsd a fogalmakat és a személyeket!",{e:true,
+parok:[["népbiztos","a Tanácsköztársaság minisztere"],["Szamuely Tibor","a vörösterror egyik irányítója"],["Prónay Pál","a fehér különítmények egyik vezetője"],["Forradalmi Kormányzótanács","a Tanácsköztársaság kormánya"]],
+tamp:"A „népbiztos” a szovjet kormányzati szóhasználatból ered.",
+magy:"A kormány tagjai népbiztosok voltak; Szamuely a Lenin-fiúk, Prónay a Rongyos Gárda tevékenységéhez kötődik.",
+fun:"A tényleges vezető Kun Béla, a külügyi népbiztos volt."}),
+q("tn10","plusz","Forrás + ismeret","egy","a Tanácsköztársaság iskolapolitikája","Mit mutat a leírás a rendszer kultúrpolitikájáról?",{forrasSzoveg:"Az oktatási intézményeket államosították, az egyházi iskolák szerzeteseit választásra kényszerítették. A hittanórák helyett társadalmi ismereteket oktattak, marxizmust is tanítottak, és eltörölték az év végi osztályzást.",forrasJel:OSSZ("A 11. évfolyamos tankönyv leírása az iskolai életről a proletárdiktatúra idején"),
+v:["Szovjet mintájú, vallásellenes, az államot az iskolák urává tévő oktatáspolitikát","A Habsburg-kori egyházi iskolák teljes támogatását és további bővítését","Az iskolák teljesen szabad működését, amelybe az állam semmiben sem szólt bele","A nyugati demokráciák iskolarendszerének átvételét kisebb módosításokkal"],
+tamp:"Mi történt az egyházi iskolákkal?",
+magy:"A kommunista rendszer ideológiai alapon alakította át az oktatást: államosítás, vallásoktatás helyett marxista ismeretek.",
+fun:"Az év végi osztályzást és a vizsgákat eltörölték."}),
+q("tn11","plusz","Kép + ismeret","egy","a plakát célja","Melyik intézkedést kívánták elviselhetőbbé tenni a Tanácsköztársaság vezetői ezzel a plakáttal?",{kep:"img/tanacs-plakat.jpg",kepAlt:"1919-es propagandaplakát: „Adjatok élelmet! Ha nincs erőnk dolgozni, nem kaphattok szerszámot, ruhát!” – parasztok kocsival, munkások szerszámmal",kepFelirat:"Propagandaplakát, 1919 – 2025. májusi középszintű feladatsor",
+v:["A beszolgáltatási kötelezettséget","Az államosítást","A hadsereg ellátását","A földek felosztását a parasztok közt"],
+tamp:"Mit kellett a parasztoknak leadniuk a városok számára?",
+magy:"A plakát a beszolgáltatást kívánta elfogadtatni: a falu adjon élelmet a városnak, cserébe szerszámot, ruhát kaphat.",
+fun:"A beszolgáltatás a parasztokat a rendszer ellen fordította."}),
+q("tn12","plusz","Gondolkodtató","egy","az antiszemitizmus fellángolása","Mi lehetett az egyik oka a zsidók elleni indulatok fellángolásának a fehérterror idején?",{
+v:["Sok zsidó származású vezető volt a Tanácsköztársaságban, ezért az indulatok a közösséget is érték","A zsidók kivételes joggal rendelkeztek a Nemzeti Hadseregben, ezért irigységet váltottak ki","Az antant követelte a zsidók megbüntetését a békefeltételekben, ezért ez történt","A zsidók a Tanácsköztársaság egész ideje alatt a kormány egyetlen támogatói voltak"],
+tamp:"A felelősséget ki-ki a saját közösségére is kiterjesztette.",
+magy:"A magas számú zsidó származású vezető miatt az indulatok az egész közösséget célozták; az áldozatok jelentős része zsidó származású volt. Ez a bűnbakképzés példája.",
+fun:"A fehérterror egyik hírhedt vezetője Héjjas Iván volt."}),
+q("tn13","nehez","Gondolkodtató","egy","a diplomáciai csapda","Miért nem hozott politikai sikert a Tanácsköztársaságnak a felvidéki kiürítés elfogadása?",{
+v:["Az antant ígéretei nem teljesültek: a románok nem vonultak ki, Kunt nem hívták meg","Az antant a kiürítés után azonnal elismerte a Tanácsköztársaságot nemzetközileg","A csehszlovákok a kiürítés után békét kötöttek a Vörös Hadsereggel a határon","A kiürítés elfogadása a Tanácsköztársaság kormányát megerősítette a tisztek körében"],
+tamp:"Mit ígért Clemenceau, és mi teljesült ebből?",
+magy:"Clemenceau a románok kivonulását ígérte, ez elmaradt, a meghívás is, így a katonai visszavonulás politikai haszon nélkül maradt.",
+fun:"A Vörös Hadsereg ezután támadást indított a románok ellen, de az összeomlott."}),
+q("tn14","nehez","Kép + ismeret","egy","a propaganda eszköze","Melyik állítás igaz a plakátra?",{kep:"img/tanacs-plakat.jpg",kepAlt:"1919-es propagandaplakát: „Adjatok élelmet! Ha nincs erőnk dolgozni, nem kaphattok szerszámot, ruhát!” – parasztok kocsival, munkások szerszámmal",kepFelirat:"Propagandaplakát, 1919 – 2025. májusi középszintű feladatsor",
+v:["Alkalmas arra, hogy bűnbaknak állítsa be az egyik társadalmi csoportot","Azt hangsúlyozza, hogy a két réteg együttműködésének köszönhetően virágzik az ország","Az osztályharcban az egyik csoport győzelmét hirdeti a másik felett","A plakát a Habsburg-ház mellett agitál a parasztok körében"],
+tamp:"Ki a hibás a szöveg szerint a munkások bajáért?",
+magy:"A felirat szerint a munkások azért nem kapnak szerszámot és ruhát, mert nem kapnak élelmet: a parasztokat teszi felelőssé, vagyis bűnbakot állít.",
+fun:"A propagandaplakátok a Tanácsköztársaság egyik fő eszközei voltak."}),
+q("tn15","nehez","Gondolkodtató","egy","a két rendszer összevetése","Melyik állítás igaz mind a Károlyi-féle köztársaságra, mind a Tanácsköztársaságra?",{
+v:["Az antant egyiket sem ismerte el, és egyik sem tudta megállítani az utódállamokat","Mindkettő bevezette a tervgazdaságot, és megszüntette a magántulajdont","Mindkettő megtartotta a Habsburg-dinasztiát a trónon, kormányzó irányításával","Mindkettő sikeresen megőrizte az ország területi egységét a támadókkal szemben"],
+tamp:"A nemzetközi elismerés kérdését vizsgáld!",
+magy:"Sem a Károlyi-kormányt, sem a Tanácsköztársaságot nem ismerte el az antant; a békekonferencia a határokról nagyrészt nélkülük döntött.",
+fun:"A hatalmat 1920 márciusában Horthy kormányzóvá választása szilárdította meg."})
+]});
+})();

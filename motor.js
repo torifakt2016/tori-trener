@@ -51,7 +51,12 @@ function belepes(uzenet=""){
 
 /* ---------- kezdőlap ---------- */
 function kovetkezo(){
- for(const m of rendezett()){const l=kor(m,"alap"),s=allas(l);if(s.kesz<s.ossz)return{m,s}}return null;
+ const r=rendezett(),nyitott=m=>{const s=allas(kor(m,"alap"));return s.kesz<s.ossz?{m,s}:null};
+ /* ott folytatjuk, ahol a diák utoljára dolgozott: a legutóbb megválaszolt kérdés moduljától előre, utána körbe */
+ let utolso=-1,ido=0;
+ r.forEach((m,i)=>m.kerdesek.forEach(q=>{const a=A().k[q.id];if(a&&lathato(q)&&(a.ido||0)>=ido&&a.ido){ido=a.ido;utolso=i}}));
+ const sor=utolso<0?r:[...r.slice(utolso),...r.slice(0,utolso)];
+ for(const m of sor){const n=nyitott(m);if(n)return n}return null;
 }
 function fooldal(){
  const k=kovetkezo(),v=valaszok().filter(x=>szamit(x.q)),ism=ismetlendo().length;
